@@ -1,27 +1,34 @@
-# Ayushmaan Sarkar — Developer Portfolio
+# Ayushmaan Sarkar
 
-A responsive, multi-section personal portfolio built with semantic HTML, CSS and vanilla JavaScript.
+**Computer Science & Engineering Student · Developer · Lifelong Learner**
 
-## Sections
-- Overview and introduction
-- Selected projects
-- About, education and current technology stack
-- Contact and social profiles
+I’m a B.Tech CSE student at **RKDF University, Ranchi**. I enjoy learning how software works end to end and turning ideas into practical projects. My current focus is strengthening programming fundamentals, building web applications, and improving through hands-on work.
 
-## Run locally
-Open `index.html` in a browser. No build tools, package installation or API keys are required.
+🌐 **[View my portfolio](https://ayushmaan-cyber.github.io/Ayushmaan-cyber/)** · 💼 [LinkedIn](https://www.linkedin.com/in/ayushmaan-sarkar-b4a4a1384/) · ✉️ [Email](mailto:ayushmaansarkar755@gmail.com)
 
-## Publish with GitHub Pages
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and `/(root)`, then save.
-4. GitHub will publish the site at `https://ayushmaan-cyber.github.io/Ayushmaan-cyber/`.
+---
 
-## Notes
-- The site uses no analytics, tracking scripts, or external AI services.
-- Google Fonts are loaded remotely; system fonts are used as fallbacks.
-- Project descriptions are intentionally limited to work that can be represented accurately. Update them as projects evolve.
-- The profile image uses the public GitHub avatar. Replace it if you prefer a different portrait.
+### What I'm working with
 
-## Built with
-HTML · CSS · JavaScript · GitHub Pages
+| Area | Technologies |
+|---|---|
+| Languages | C++, Python, JavaScript |
+| Frontend | HTML, CSS, Responsive UI |
+| Backend | FastAPI, REST APIs |
+| Data | PostgreSQL |
+| Tools | Git, GitHub |
+
+### Selected projects
+
+- **[Study Sphere](https://study-sphere-r1rk.onrender.com)** — A study workspace for session tracking, timetable planning, subject notes and quizzes, with account-based cloud sync. [Source code](https://github.com/Ayushmaan-cyber/Study-Sphere-)
+- **Vrajesh Road Safety** — A road-safety focused software project currently in development.
+
+### A little more
+
+- 🎓 B.Tech in Computer Science & Engineering — RKDF University, Ranchi
+- 🧩 Interested in software development and practical problem-solving
+- 🏏 Outside coding: cricket, gaming and music
+
+---
+
+*Learning steadily. Building thoughtfully. Improving with every iteration.*
