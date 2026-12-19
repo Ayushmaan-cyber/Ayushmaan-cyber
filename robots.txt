@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayushmaan-cyber.github.io/Ayushmaan-cyber/sitemap.xml
