@@ -1,33 +1,27 @@
-# Hi, I'm Ayushmaan Sarkar 👋
+# Ayushmaan Sarkar — Developer Portfolio
 
-🎓 B.Tech Computer Science & Engineering student at **RKDF University, Ranchi**.
+A responsive, multi-section personal portfolio built with semantic HTML, CSS and vanilla JavaScript.
 
-I'm a computer science student interested in software development, web technologies, and building practical projects that solve real-world problems.
+## Sections
+- Overview and introduction
+- Selected projects
+- About, education and current technology stack
+- Contact and social profiles
 
-### 💻 Technical Skills
-- **Programming:** C, C++, Python (Basics)
-- **Web Development:** HTML, CSS
-- **Currently Learning:** Strengthening programming fundamentals and building full-stack projects
+## Run locally
+Open `index.html` in a browser. No build tools, package installation or API keys are required.
 
-### 🚀 Projects
+## Publish with GitHub Pages
+1. Open the repository **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the `main` branch and `/(root)`, then save.
+4. GitHub will publish the site at `https://ayushmaan-cyber.github.io/Ayushmaan-cyber/`.
 
-**Study Sphere — Student Study Tracker**
-- A student-focused website for tracking study hours, organising subject-wise notes, planning study schedules, and practising quizzes.
-- Built with a focus on a simple, accessible student experience.
+## Notes
+- The site uses no analytics, tracking scripts, or external AI services.
+- Google Fonts are loaded remotely; system fonts are used as fallbacks.
+- Project descriptions are intentionally limited to work that can be represented accurately. Update them as projects evolve.
+- The profile image uses the public GitHub avatar. Replace it if you prefer a different portrait.
 
-**Vrajesh Road Safety Network**
-- A road-safety project focused on reporting road hazards, viewing reports on maps, and supporting report management.
-
-### 🎯 Current Goals
-- Strengthen my programming and problem-solving skills.
-- Build useful, practical software projects.
-- Gain real-world experience through an IT internship.
-- Keep learning and improving as a developer.
-
-### 🤝 Connect With Me
-- **GitHub:** [Ayushmaan-cyber](https://github.com/Ayushmaan-cyber)
-- **LinkedIn:** [Ayushmaan Sarkar](https://www.linkedin.com/in/ayushmaan-sarkar-b4a4a1384)
-- **Email:** [ayushmaansarkar755@gmail.com](mailto:ayushmaansarkar755@gmail.com)
-
----
-*Learning, building, and growing one project at a time.*
+## Built with
+HTML · CSS · JavaScript · GitHub Pages
